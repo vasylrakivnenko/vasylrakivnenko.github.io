@@ -12,6 +12,7 @@ export const site = {
   role: "AI Engineer",
   origin: "https://vasylrakivnenko.github.io",
   email: "vasyl@stanford.edu",
+  cv: "/cv/Vasyl_Rakivnenko_CV.pdf",
   linkedin: "https://www.linkedin.com/in/rakivnenkov",
   x: "https://x.com/rakivnenkow",
   github: "https://github.com/vasylrakivnenko",
@@ -19,69 +20,55 @@ export const site = {
   calendly:
     "https://calendly.com/vasyl-stanford/fractional-chief-ai-discovery-call",
   description:
-    "AI Engineer in Silicon Valley. I build enterprise AI solutions to automate workflows and boost productivity — agentic systems, retrieval, evaluation and the infrastructure that keeps them running.",
+    "AI Engineer at Stanford. I teach engineers and managers how to use and supervise AI coding agents.",
 };
 
-/* ------------------------------------------------------------- nav ----- */
+/* ------------------------------------------------------------ intro ---- */
 
-export const nav = [
-  { href: "#about", label: "About me" },
-  { href: "#work", label: "Portfolio" },
-  { href: "#research", label: "Research & Blog" },
-  { href: "/cv/", label: "My CV" },
+export const intro = {
+  photo: { src: "/assets/vasyl.jpg", alt: "Vasyl Rakivnenko" },
+  body: "I run workshops on how to use and supervise AI coding agents for managers and software engineers, at Stanford (TECH 43) and privately.",
+};
+
+/* ------------------------------------------------------- experience ---- */
+/* Headlines only. Detail lives on /cv/. */
+
+export const experience = [
+  { when: "2025 – now", role: "AI Technical Lead", org: "Stanford University" },
+  { when: "2026 – now", role: "Instructor", org: "Stanford University" },
+  { when: "2024 – now", role: "Research Affiliate", org: "Stanford University" },
+  { when: "2022 – 2024", role: "Founder, CTO", org: "Ingest AI Labs" },
+  { when: "2020 – 2022", role: "Founder, CTO", org: "Alko Prevent" },
+  { when: "2015 – 2022", role: "Co-Founder, CEO", org: "Servired" },
 ];
 
-/* --------------------------------------------------------- the hero ---- */
+/* -------------------------------------------------------- education ---- */
 
-export const hero = {
-  eyebrow: "AI Engineering and Leadership · Silicon Valley",
-  headline: "AI is the new electricity.",
-  headlineAccent: "Don’t let your business run in the dark.",
-  lede: "I build enterprise AI solutions to automate workflows and boost productivity.",
-  // Only tools that appear in work you've actually shown me.
-  stack: ["python", "flask", "postgres", "pydantic", "claude + gpt", "cloud run"],
-  // Credential chips used to sit here. With the About block now directly
-  // below the hero, they repeated its ticker within one scroll, so the hero
-  // ends on the stack line instead. To bring them back, restore a `chips`
-  // array here and re-add the `.hero__chips` div in build.mjs heroSection().
-  image: {
-    src: "/assets/1702346092406_1781039882681-CreCwZNO.jpg",
-    alt: "Vasyl Rakivnenko speaking at Stanford",
-  },
-};
+export const education = [
+  { when: "2023", role: "Stanford Executive Program (SEP)", org: "Stanford GSB" },
+  { when: "2018 – 2020", role: "MBA", org: "Kozminski University" },
+  { when: "2008 – 2011", role: "BBA", org: "Mondragon Unibertsitatea" },
+];
 
-/* ------------------------------------------------------------ about ---- */
-/* This block is preserved verbatim from the previous site by request. */
+/* --------------------------------------------------------- speaking ---- */
 
-export const about = {
-  marquee: [
-    "AI Technical Lead — Legal Design Lab, Stanford Law School",
-    "Instructor — Stanford Continuing Studies (TECH 43)",
-    "Research Affiliate — Value Chain Innovation Initiative, Stanford GSB",
-    "3× Forbes-recognised founder (Poland)",
-    "170-person company bootstrapped",
-    "~$10M revenue, zero outside capital",
-    "Granted patent — PL247981B1",
-    "Bias in Text Embedding Models — arXiv:2406.12138",
-  ],
-  title: "I’ve actually run a business — not just advised one.",
-  paragraphs: [
-    "I’m not a consultant who’s never carried a P&L. I bootstrapped a company from nothing to 170+ people and roughly $10M in revenue — recognised 3× by Forbes in Poland as one of the fastest-growing companies in the country — and I made payroll every single month. That taught me the thing most AI people miss: technology only matters if it moves the business.",
-    "Today I lead AI engineering at Stanford Law School, research AI economics at the Stanford GSB, and teach working professionals how to build with — and safely supervise — AI agents. I’ve shipped real AI in regulated, high-stakes settings, including a patented system piloted with clinicians.",
-    "So when we work together, you get both halves: someone who can sit across from your executives and talk business, and someone who’ll open the laptop and build the thing. Strategy and execution, from one person.",
-  ],
+export const speaking = {
   photos: [
     {
-      src: "/assets/Teaching_AI_at_Stanford_CSP_1781543611704-BktDRNav.jpg",
-      alt: "Teaching AI at Stanford Continuing Studies",
+      src: "/assets/tech43-q3-2026.jpg",
+      alt: "TECH 43 at Stanford, Autumn 2026",
     },
     {
       src: "/assets/Speaking_at_Stanford_GSB_1781543654823-DjnrncIt.jpg",
-      alt: "Panel speaker at Stanford GSB",
+      alt: "Speaking at Stanford Executive Program, 2024",
+    },
+    {
+      src: "/assets/Teaching_AI_at_Stanford_CSP_1781543611704-BktDRNav.jpg",
+      alt: "TECH 43 at Stanford, Spring 2026",
     },
     {
       src: "/assets/Speaking_at_Stanford_IT_Conference_1781543884835-TuZP-RYM.jpg",
-      alt: "Stanford IT Conference — Agentic Coding",
+      alt: "Stanford IT Conference — Agentic Coding, 2025",
     },
     {
       src: "/assets/1702346092406_1781039882681-CreCwZNO.jpg",
@@ -93,18 +80,12 @@ export const about = {
     },
     {
       src: "/assets/Speaking_at_Network_VC_event_1781544156039-CIKeLDQi.jpg",
-      alt: "Silicon Valley VC pitch event",
+      alt: "Judging for Silicon Valley Pitch event",
     },
     {
       src: "/assets/Speaking_at_Google_1781544157456-CGH99UCD.jpg",
-      alt: "Silicon Valley Google Developer Group",
+      alt: "Workshop at the SV Google Developer Group, 2024",
     },
-  ],
-  stats: [
-    { value: 170, suffix: "+", label: "people hired & managed" },
-    { value: "$10M+", label: "revenue bootstrapped" },
-    { value: 3, label: "times Forbes recognised" },
-    { value: 11, label: "years in tech & business leadership" },
   ],
 };
 
@@ -133,6 +114,12 @@ export const research = {
   ],
   blog: [
     {
+      // no date yet: undated entries sort to the top
+      title: "SAICA-Bench: Is the Most Expensive Model the Best Code Reviewer?",
+      where: "Towards AI",
+      href: "https://medium.com/towards-artificial-intelligence/saica-bench-is-the-most-expensive-model-the-best-code-reviewer-69bdac0ee3f8",
+    },
+    {
       date: "Dec 2025",
       title:
         "Deep Compression, 2015: How Much More Can We Squeeze in 2025?",
@@ -154,58 +141,11 @@ export const research = {
       href: "https://medium.com/@rakivnenko",
     },
     {
-      date: "Aug 2025",
-      title: "Why LLMs Fail When It Actually Matters (And How to Fix It)",
-      where: "Medium",
-      href: "https://medium.com/@rakivnenko",
-    },
-    {
-      date: "Jul 2025",
-      title:
-        "Best Vision-Enabled LLMs for Data Extraction: Cost–Performance Benchmark",
-      where: "Legal Design and Innovation",
-      href: "https://medium.com/@rakivnenko",
-    },
-    {
-      date: "Nov 2024",
-      title:
-        "Optimizing Truck Load Matching with the Average Nearest Neighbor Algorithm",
-      where: "Medium",
-      href: "https://medium.com/@rakivnenko",
-    },
-    {
       date: "Oct 2024",
       title:
         "Toward Responsible AI: Uncovering Gender Bias in Leading Embedding Models",
       where: "Forbes",
       href: "https://www.forbes.com/councils/forbesbusinessdevelopmentcouncil/2024/10/01/toward-responsible-ai-uncovering-gender-bias-in-leading-embedding-models/",
     },
-    {
-      date: "Apr 2024",
-      title:
-        "Comparing Diagnostic Capabilities of Vision AI Models in Dermatology",
-      where: "Medium",
-      href: "https://medium.com/@rakivnenko",
-    },
-    {
-      date: "Jan 2024",
-      title: "Implement AI as an Employee",
-      where: "Forbes",
-      href: "https://councils.forbes.com/profile/Vasyl-Rakivnenko-AI-Technical-Lead-Stanford-University/0ff2e6b1-8d15-409b-a76c-be51bfa367c7",
-    },
-    {
-      date: "Nov 2023",
-      title: "Build Nearly Any AI Solution with These 5 Models",
-      where: "Medium",
-      href: "https://medium.com/@rakivnenko",
-    },
   ],
-};
-
-/* ---------------------------------------------------------- contact ---- */
-
-export const contact = {
-  title: "Tell me what’s slow, manual, or unreliable.",
-  body: "I’ll tell you honestly whether AI is the right tool for it — and if it is, what the highest-value place to start looks like and roughly what it takes to build. Thirty minutes, no deck, no obligation.",
-  cta: "Book a call",
 };

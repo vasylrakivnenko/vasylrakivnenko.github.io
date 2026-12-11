@@ -13,25 +13,13 @@
    the whole workflow: one edit per project, when the evidence exists.
    ========================================================================== */
 
-/* One accent per sector. Muted and closely valued so six colours read as a
-   set rather than a rainbow — each is used only for the chip and a hairline
-   at the top of the card. */
-export const sectors = {
-  legal: { label: "Legal", color: "#3B5BDB", tint: "#EEF1FE" },
-  "internal-ops": { label: "Internal ops", color: "#C0703A", tint: "#FDF2E9" },
-  mining: { label: "Mining", color: "#8A6D3B", tint: "#F8F2E6" },
-  edutech: { label: "Education", color: "#6741D9", tint: "#F1EDFD" },
-  transportation: { label: "Logistics", color: "#0B7285", tint: "#E6F3F5" },
-  healthtech: { label: "Health", color: "#2B8A5A", tint: "#E8F5EE" },
-};
-
 export const projects = [
   {
     sector: "internal-ops",
     title: "Sales conversation QA at full coverage",
     meta: "AI Engineer · enterprise sales org",
     one: "Two analysts were hand-picking about 1% of calls to review. We ingested every call instead — roughly 17,000 a day — running local NLP for phrase detection and an LLM to score each conversation against the sales playbook.",
-    outcome: "Review coverage 1% → 100%. Sales conversion up 20%.",
+    outcome: "Quality assurance department productivity up 8x, with review coverage going from 1% of calls to 100%.",
   },
   {
     sector: "legal",
@@ -39,10 +27,7 @@ export const projects = [
     meta: "Design and build, end to end · law firm, Los Angeles",
     one: "Before an eviction trial both sides file a checklist of the jury instructions they want read — 15–25 per case, each one full of blanks a paralegal retyped by hand from the complaint, down to which verb agrees with how many defendants there are. The app reads the filed checklist, fills what it can from a 96-template library, and returns a Word draft that highlights every value it filled in yellow and every blank it couldn’t in red. It never picks which instructions apply, and it never hides a gap behind a plausible guess.",
     outcome:
-      "A 22-instruction case drafted in about a minute. 70 of the 96 templates need no model call at all.",
-    // TODO: the business number, once you have it — cases processed, before/
-    // after time per case, or rework rate. That would be stronger than the
-    // engineering timings above.
+      "Attorney time to prepare jury instructions cut from up to 4 hours to about 30 minutes per case, an 80% time saving.",
   },
   {
     sector: "mining",
